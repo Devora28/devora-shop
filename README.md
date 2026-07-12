@@ -26,7 +26,7 @@
 - Multi-step checkout process
 - Shipping address management
 - Zarinpal payment gateway integration
-- Order tracking and history
+- Order history and status tracking
 
 ### 👤 User Profiles
 - Dashboard with order statistics
@@ -156,7 +156,7 @@ MAIL_PASSWORD=
 - Laravel handles all business logic and data operations
 - Inertia.js seamlessly bridges Laravel and Vue 3
 - Vue 3 provides interactive UI components
-- All requests go through PHP controllers, no separate API
+- The application uses Inertia.js instead of a separate frontend API layer.
 
 **Payment Flow**:
 - Order created → Payment request sent to Zarinpal → User redirected to gateway → Verification callback → Order status updated → Stock reduced
@@ -216,6 +216,22 @@ MAIL_PASSWORD=
 - Structured error handling
 - Responsive design with Tailwind CSS
 - Vue 3 Composition API best practices
+
+---
+
+## Screenshots
+
+### Homepage
+
+![Homepage](screenshots/home.png)
+
+### Product Details
+
+![Product](screenshots/product.png)
+
+### Checkout
+
+![Checkout](screenshots/checkout.png)
 
 ---
 
