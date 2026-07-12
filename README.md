@@ -4,6 +4,22 @@
 
 ---
 
+## 🖼️ Screenshots
+
+### Homepage
+
+![Homepage](screenshots/home.png)
+
+### Product Details
+
+![Product](screenshots/product.png)
+
+### Checkout
+
+![Checkout](screenshots/checkout.png)
+
+---
+
 ## ✨ Features
 
 ### 👥 Authentication
@@ -216,22 +232,6 @@ MAIL_PASSWORD=
 - Structured error handling
 - Responsive design with Tailwind CSS
 - Vue 3 Composition API best practices
-
----
-
-## 🖼️ Screenshots
-
-### Homepage
-
-![Homepage](screenshots/home.png)
-
-### Product Details
-
-![Product](screenshots/product.png)
-
-### Checkout
-
-![Checkout](screenshots/checkout.png)
 
 ---
 
