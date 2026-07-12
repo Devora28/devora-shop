@@ -219,7 +219,7 @@ MAIL_PASSWORD=
 
 ---
 
-## Screenshots
+## 🖼️ Screenshots
 
 ### Homepage
 
