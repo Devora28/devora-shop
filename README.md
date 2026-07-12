@@ -172,7 +172,7 @@ MAIL_PASSWORD=
 - Laravel handles all business logic and data operations
 - Inertia.js seamlessly bridges Laravel and Vue 3
 - Vue 3 provides interactive UI components
-- The application uses Inertia.js instead of a separate frontend API layer.
+- The application uses Inertia.js as a bridge between Laravel and Vue 3 instead of maintaining a separate frontend API layer.
 
 **Payment Flow**:
 - Order created → Payment request sent to Zarinpal → User redirected to gateway → Verification callback → Order status updated → Stock reduced
@@ -190,6 +190,7 @@ MAIL_PASSWORD=
 - **Products**: Variants, images, categories, pricing, discounts
 - **Orders**: Full lifecycle with items, payments, and shipping
 - **Activity Logging**: Track all user actions for auditing
+- **Database Relationships**: One-to-many and many-to-many relationships using Eloquent ORM
 
 ---
 
@@ -238,7 +239,8 @@ MAIL_PASSWORD=
 ## 📞 Author
 
 **Devora28**  
-[GitHub Profile](https://github.com/Devora28)
+GitHub:
+https://github.com/Devora28
 
 ---
 
@@ -250,8 +252,8 @@ MIT License - see LICENSE file for details
 
 <div align="center">
 
-**Built with professional development practices** • **Production-oriented approach** • **Modern tech stack**
+⭐ If you find this project useful, consider giving it a star.
 
-[View on GitHub](https://github.com/Devora28/devora-shop)
+Built with professional development practices • Modern tech stack
 
 </div>
