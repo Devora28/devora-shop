@@ -152,7 +152,7 @@
                                         data-modal-toggle="gallery-modal"
                                     >
                                         <img
-                                            :src="product.main_image??''"
+                                            :src="product.main_image ? `/storage/${product.main_image}` : ''"
                                             :alt="product.title"
                                             loading="lazy"
                                             class="mx-auto h-full w-full cursor-pointer rounded-xl"
@@ -592,7 +592,7 @@
                                         </div>
 
                                         <img
-                                            :src="relatedProduct.main_image ?? ''"
+                                            :src="relatedProduct.main_image ? `/storage/${relatedProduct.main_image}` : ''"
                                             :alt="relatedProduct.title"
                                             class="aspect-[1/1] w-full rounded-xl object-cover"
                                         />

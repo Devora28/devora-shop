@@ -21,7 +21,7 @@
                 </div>
                 <!-- Image -->
                 <img
-                    :src="product.main_image??''"
+                    :src="`/storage/${product.main_image}`"
                     :alt="product.title"
                     class="aspect-[1/1] w-full rounded-xl object-cover"
                 />

@@ -12,7 +12,7 @@
             class="flex flex-col items-center justify-center rounded-lg bg-muted px-5 py-5"
         >
             <img
-                :src="theBrand.brand_image??''"
+                :src="theBrand.brand_image ? `/storage/${theBrand.brand_image}` : ''"
                 class="mb-4 h-[50px] rounded-lg"
                 :alt="theBrand.brand_slug"
             />

@@ -8,15 +8,15 @@
 
 ### Homepage
 
-![Homepage](screenshots/home.png)
-
+![Homepage](./demo/home.png)
+![Homepage](./demo/home2.png)
 ### Product Details
 
-![Product](screenshots/product.png)
+![Product](./demo/product.png)
 
 ### Checkout
 
-![Checkout](screenshots/checkout.png)
+![Checkout](./demo/checkout.png)
 
 ---
 

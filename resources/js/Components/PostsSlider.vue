@@ -28,7 +28,7 @@
                 <!-- Image -->
                 <div class="overflow-hidden rounded-xl rounded-br-[50px]">
                     <img
-                        :src="thePost.thumbnail??''"
+                        :src="thePost.thumbnail ? `/storage/${thePost.thumbnail}` : 'images/blog4.jpg'"
                         :alt="thePost.title"
                         class="aspect-video w-full rounded-xl rounded-br-[50px] object-cover duration-500 group-hover:scale-110"
                     />

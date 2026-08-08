@@ -78,8 +78,8 @@
                                         <div class="relative row-span-2 min-w-fit xs:mx-auto">
                                             <Link :href="route('product-details',{id:item.product_id,slug:item.slug})">
                                                 <img
-                                                    src="/images/p1.png"
-                                                    alt="نایک زوم پگاسوس توربو مشکی"
+                                                    :src="`/storage/${item.image}`"
+                                                    :alt="item.title"
                                                     class="h-25 w-25 rounded-lg object-cover sm:h-28 sm:w-28"
                                                 />
                                             </Link>

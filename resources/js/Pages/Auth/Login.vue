@@ -226,7 +226,7 @@
                             <span
                                 class="pointer-events-none absolute start-3 -translate-y-1/2 rounded-full bg-muted px-2 text-xs text-text/80 transition-all duration-200 peer-placeholder-shown:top-1/2 peer-placeholder-shown:text-sm peer-focus:text-xs peer-focus:peer-placeholder-shown:top-0 xs:text-sm md:text-sm md:peer-placeholder-shown:text-base md:peer-focus:text-sm lg:start-5"
                             >
-                                شماره موبایل یا ایمیل
+                                ایمیل
                             </span>
                         </label>
                         <p v-if="form.errors.identifier" class="h-5 text-sm text-warning">

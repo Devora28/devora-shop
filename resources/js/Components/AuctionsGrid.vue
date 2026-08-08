@@ -13,7 +13,7 @@
     >
         <!-- Image -->
         <img
-            :src="product.main_image??''"
+            :src="`/storage/${product.main_image}`"
             :alt="product.title"
             class="rounded-lg"
         />

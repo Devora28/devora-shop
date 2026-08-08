@@ -30,7 +30,7 @@
                         class="relative flex size-18 items-center justify-center rounded-full bg-secondary"
                     >
                         <img
-                            :src="product.main_image??''"
+                            :src="`/storage/${product.main_image}`"
                             :alt="product.title"
                             class="size-14 rounded-full object-cover"
                         />

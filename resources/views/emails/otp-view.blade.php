@@ -9,7 +9,7 @@
 <table align="center" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px; margin:auto; padding:40px 20px;">
     <tr>
         <td style="text-align:center; padding-bottom:30px;">
-            <img src="https://i.ibb.co/F4NpDNHD/logo.png" alt="لوگو" style="max-width:150px; height:auto; display:block; margin:auto;"/>
+            <img src="https://i.ibb.co/KzF2jzzv/logo.png" alt="لوگو" style="max-width:150px; height:auto; display:block; margin:auto;"/>
         </td>
     </tr>
     <tr>
